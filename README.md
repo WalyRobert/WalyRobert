@@ -30,13 +30,21 @@ Sou interessado na aplicação de tecnologia, inteligência artificial e ciênci
 - Experiências 3D, realidade virtual e vídeo imersivo
 - Prototipagem e desenvolvimento de soluções
 
+## <span style="color:#28CFFF">▰</span> CONECTE-SE
+
+<div align="center">
+  <a href="https://instagram.com/waly_robert">
+    <img src="https://img.shields.io/badge/Instagram-@waly_robert-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @waly_robert" />
+  </a>
+</div>
+
 ## <span style="color:#28CFFF">▰</span> PROJETOS EM DESTAQUE
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/WalyRobert/gaby-app">Gaby App</a></h3>
-      Assistente experimental que explora o uso de IA para interpretar instruções e simular automação de interfaces.
+      <h3>📊 <a href="https://github.com/WalyRobert/dataexplorer-ai">DataExplorer AI</a></h3>
+      Exploração de CSV com resumo local e interpretação por Gemini, DeepSeek ou OpenAI.
       <br/><sub>React · TypeScript · Vite · IA</sub>
     </td>
     <td width="50%" valign="top">
@@ -52,8 +60,8 @@ Sou interessado na aplicação de tecnologia, inteligência artificial e ciênci
       <br/><sub>React · TypeScript · Three.js</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🥽 <a href="https://github.com/WalyRobert/dr360-app">DR360 App</a></h3>
-      Implementação independente voltada à visualização de vídeos 360° e experiências imersivas.
+      <h3>🥽 <a href="https://github.com/WalyRobert/aerovision-3d-ar">AeroVision 3D AR</a></h3>
+      Visualizador experimental de modelos 3D GLB com câmera de fundo opcional e realidade aumentada.
       <br/><sub>React · TypeScript · Three.js</sub>
     </td>
   </tr>
